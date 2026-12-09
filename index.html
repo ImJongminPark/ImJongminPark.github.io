@@ -133,7 +133,7 @@ section{padding:56px 0;border-top:1px solid var(--rule)}
   width:150px;aspect-ratio:4/3;border-radius:6px;overflow:hidden;
   background:var(--accent-soft);display:grid;place-items:center;
 }
-.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb img{width:100%;height:100%;object-fit:contain;display:block}
 .thumb .mono{font-family:var(--display);font-size:1.3rem;color:var(--accent);font-style:italic}
 .venue{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px;font-size:.92rem;color:var(--mid)}
 .venue .tag{
@@ -273,7 +273,7 @@ footer{padding:36px 0 48px;color:var(--mid);font-size:.92rem}
     <div class="publist">
 
       <article class="pub" data-type="preprint">
-        <div class="thumb"><img src="images/webspline.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mono',textContent:'∿'}))"></div>
+        <div class="thumb"><img src="images/webspline.jpg" alt="WebSpline steering-wheel reconstruction and rendering-speed comparison" loading="lazy" decoding="async" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mono',textContent:'∿'}))"></div>
         <div>
           <div class="venue"><span class="tag soft">Preprint</span><span>arXiv, June 2026 · under review</span></div>
           <h3>WebSpline: Structure-Informed Splines for Real-Time 3D Gaussians from Monocular Videos</h3>
@@ -283,7 +283,7 @@ footer{padding:36px 0 48px;color:var(--mid);font-size:.92rem}
       </article>
 
       <article class="pub" data-type="conference">
-        <div class="thumb"><img src="images/ecosplat.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mono',textContent:'Eco'}))"></div>
+        <div class="thumb"><img src="images/ecosplat.webp" alt="Scene reconstructions at different Gaussian budgets" loading="lazy" decoding="async" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mono',textContent:'Eco'}))"></div>
         <div>
           <div class="venue"><span class="tag">CVPR 2026</span><span class="tag hl">Highlight</span><span>top 3.6% of 16,092 submissions</span></div>
           <h3>EcoSplat: Efficiency-controllable Feed-forward 3D Gaussian Splatting from Multi-view Images</h3>
@@ -297,7 +297,7 @@ footer{padding:36px 0 48px;color:var(--mid);font-size:.92rem}
       </article>
 
       <article class="pub" data-type="conference">
-        <div class="thumb"><img src="images/mobgs.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mono',textContent:'MoBGS'}))"></div>
+        <div class="thumb"><img src="images/mobgs.webp" alt="MoBGS and baseline reconstructions of a moving scene" loading="lazy" decoding="async" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mono',textContent:'MoBGS'}))"></div>
         <div>
           <div class="venue"><span class="tag">AAAI 2026</span><span>acceptance rate 17.6%</span></div>
           <h3>MoBGS: Motion Deblurring Dynamic 3D Gaussian Splatting for Blurry Monocular Video</h3>
@@ -311,7 +311,7 @@ footer{padding:36px 0 48px;color:var(--mid);font-size:.92rem}
       </article>
 
       <article class="pub" data-type="conference">
-        <div class="thumb"><img src="images/splinegs.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mono',textContent:'∿'}))"></div>
+        <div class="thumb"><img src="images/splinegs.webp" alt="SplineGS comparison on a dynamic scene" loading="lazy" decoding="async" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mono',textContent:'∿'}))"></div>
         <div>
           <div class="venue"><span class="tag">CVPR 2025</span><span>acceptance rate 22.1%</span></div>
           <h3>SplineGS: Robust Motion-Adaptive Spline for Real-Time Dynamic 3D Gaussians from Monocular Video</h3>
@@ -325,7 +325,7 @@ footer{padding:36px 0 48px;color:var(--mid);font-size:.92rem}
       </article>
 
       <article class="pub" data-type="journal">
-        <div class="thumb"><img src="images/moblurf.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mono',textContent:'RF'}))"></div>
+        <div class="thumb"><img src="images/moblurf.webp" alt="MoBluRF and HyperNeRF reconstructions of a hand holding a red object" loading="lazy" decoding="async" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mono',textContent:'RF'}))"></div>
         <div>
           <div class="venue"><span class="tag">IEEE TPAMI 2025</span><span>vol. 47, no. 9, pp. 7752–7770</span></div>
           <h3>MoBluRF: Motion Deblurring Neural Radiance Fields for Blurry Monocular Video</h3>
@@ -340,7 +340,7 @@ footer{padding:36px 0 48px;color:var(--mid);font-size:.92rem}
       </article>
 
       <article class="pub" data-type="conference">
-        <div class="thumb"><img src="images/compass.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mono',textContent:'⊕'}))"></div>
+        <div class="thumb"><img src="images/compass.png" alt="COMPASS image reconstructions across spatial scales" loading="lazy" decoding="async" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mono',textContent:'⊕'}))"></div>
         <div>
           <div class="venue"><span class="tag">ICCV 2023</span><span>acceptance rate 25.0%</span></div>
           <h3>COMPASS: High-Efficiency Deep Image Compression with Arbitrary-scale Spatial Scalability</h3>
